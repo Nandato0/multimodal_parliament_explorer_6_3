@@ -1,0 +1,1214 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2025.3.22)  24 MAR 2025 00:19
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**src/main/resources/temp/rede.tex
+(./src/main/resources/temp/rede.tex
+LaTeX2e <2023-11-01> patch level 1
+L3 programming layer <2024-01-22>
+(/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2023/05/17 v1.4n Standard LaTeX document class
+(/usr/share/texlive/texmf-dist/tex/latex/base/size10.clo
+File: size10.clo 2023/05/17 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count187
+\c@section=\count188
+\c@subsection=\count189
+\c@subsubsection=\count190
+\c@paragraph=\count191
+\c@subparagraph=\count192
+\c@figure=\count193
+\c@table=\count194
+\abovecaptionskip=\skip48
+\belowcaptionskip=\skip49
+\bibindent=\dimen140
+)
+(/usr/share/texlive/texmf-dist/tex/latex/base/inputenc.sty
+Package: inputenc 2021/02/14 v1.3d Input encoding file
+\inpenc@prehook=\toks17
+\inpenc@posthook=\toks18
+)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+Package: graphicx 2021/09/16 v1.2d Enhanced LaTeX Graphics (DPC,SPQR)
+
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+\KV@toks@=\toks19
+)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+Package: graphics 2022/03/10 v1.4e Standard LaTeX Graphics (DPC,SPQR)
+
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty
+Package: trig 2021/08/11 v1.11 sin cos tan (DPC)
+)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 107.
+
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-def/pdftex.def
+File: pdftex.def 2022/09/22 v1.2b Graphics/color driver for pdftex
+))
+\Gin@req@height=\dimen141
+\Gin@req@width=\dimen142
+)
+(/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
+File: l3backend-pdftex.def 2024-01-04 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count195
+\l__pdf_internal_box=\box51
+)
+(src/main/resources/temp/rede.aux)
+\openout1 = `rede.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 6.
+LaTeX Font Info:    ... okay on input line 6.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 6.
+LaTeX Font Info:    ... okay on input line 6.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 6.
+LaTeX Font Info:    ... okay on input line 6.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 6.
+LaTeX Font Info:    ... okay on input line 6.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 6.
+LaTeX Font Info:    ... okay on input line 6.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 6.
+LaTeX Font Info:    ... okay on input line 6.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 6.
+LaTeX Font Info:    ... okay on input line 6.
+
+(/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count196
+\scratchdimen=\dimen143
+\scratchbox=\box52
+\nofMPsegments=\count197
+\nofMParguments=\count198
+\everyMPshowfont=\toks20
+\MPscratchCnt=\count199
+\MPscratchDim=\dimen144
+\MPnumerator=\count266
+\makeMPintoPDFobject=\count267
+\everyMPtoPDFconversion=\toks21
+) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
+85.
+
+(/usr/share/texlive/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Liv
+e
+))
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <12> on input line 7.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <8> on input line 7.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <6> on input line 7.
+
+
+LaTeX Warning: No \author given.
+
+<src/main/resources/exportBilder/image.jpg, id=1, 283.0575pt x 377.41pt>
+File: src/main/resources/exportBilder/image.jpg Graphic file (type jpg)
+<use src/main/resources/exportBilder/image.jpg>
+Package pdftex.def Info: src/main/resources/exportBilder/image.jpg  used on inp
+ut line 9.
+(pdftex.def)             Requested size: 172.5pt x 230.00668pt.
+[1
+
+{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map} <./src/main/resources/expor
+tBilder/image.jpg>] (src/main/resources/temp/rede.toc
+Overfull \hbox (13.2123pt too wide) in paragraph at lines 7--7
+ [] [] \OT1/cmr/bx/n/10 auf Ver-lan-gen der Frak-tio-nen SPD, B[]UNDNIS 90/DIE 
+GR[]UNEN 
+ []
+
+
+Overfull \hbox (0.53033pt too wide) in paragraph at lines 12--12
+ [] [] \OT1/cmr/bx/n/10 a) Er-ste Be-ratung des von den Ab-ge-ord-neten Dr. Luk
+as K^^?ohler, 
+ []
+
+
+Overfull \hbox (2.12625pt too wide) in paragraph at lines 12--12
+ \OT1/cmr/bx/n/10 Geset-zes zur Frei-heit von Liefer-ket-tenb^^?urokratie und z
+ur Aufhe- 
+ []
+
+
+Overfull \hbox (116.6395pt too wide) in paragraph at lines 12--12
+ \OT1/cmr/bx/n/10 bung des Liefer-ket-ten-sorgfalt-spflicht-enge-set-zes (Liefe
+r-ket-tenb^^?urokratiefreiheitsgesetz { 
+ []
+
+[2])
+\tf@toc=\write3
+\openout3 = `rede.toc'.
+
+ [3] [4]
+Overfull \hbox (3.4482pt too wide) in paragraph at lines 25--29
+\OT1/cmr/bx/n/10 darf, um die ex-is-ten-zsich-ern-den Leis-tun-gen f^^?ur Kinde
+r sicherzustellen? 
+ []
+
+[5] [6]
+Overfull \hbox (32.75473pt too wide) in paragraph at lines 36--36
+[] \OT1/cmr/bx/n/14.4 Be-ratung des Antrags der Frak-tion der CDU/CSU 
+ []
+
+
+Overfull \hbox (2.85425pt too wide) in paragraph at lines 37--39
+\OT1/cmr/bx/n/10 rechtssichere F^^?u^^Ye. Wir gehen ^^?uber die EU-Fahrgastrech
+teverordnung
+ []
+
+[7] [8]
+
+! LaTeX Error: Command \quotedblbase unavailable in encoding OT1.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.42 ...e jetzt gemeinsam angehen. Vielen Dank.  }
+                                                  
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+! LaTeX Error: Command \quotedblbase unavailable in encoding OT1.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.42 ...e jetzt gemeinsam angehen. Vielen Dank.  }
+                                                  
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+! LaTeX Error: Command \quotedblbase unavailable in encoding OT1.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.42 ...e jetzt gemeinsam angehen. Vielen Dank.  }
+                                                  
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+Overfull \hbox (6.78694pt too wide) in paragraph at lines 41--43
+\OT1/cmr/bx/n/10 fallen, Schutzausr^^?ustungen f^^?ur Men-schen in am-bu-lanten
+ Set-tings waren
+ []
+
+[9] [10]
+
+! LaTeX Error: Command \quotedblbase unavailable in encoding OT1.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.46 ...h, entlohnt werden müssen. Vielen Dank. }
+                                                  
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+! LaTeX Error: Command \quotedblbase unavailable in encoding OT1.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.46 ...h, entlohnt werden müssen. Vielen Dank. }
+                                                  
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+! LaTeX Error: Command \quotedblbase unavailable in encoding OT1.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.46 ...h, entlohnt werden müssen. Vielen Dank. }
+                                                  
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+! LaTeX Error: Unicode character   (U+202F)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.46 ...h, entlohnt werden müssen. Vielen Dank. }
+                                                  
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+[11] [12]
+Overfull \hbox (34.10918pt too wide) in paragraph at lines 49--51
+\OT1/cmr/bx/n/10 Regierun-gen waren, die Un-gle-ich-be-hand-lun-gen von Men-sch
+en im B^^?urgergeld
+ []
+
+
+Overfull \hbox (8.0857pt too wide) in paragraph at lines 49--51
+\OT1/cmr/bx/n/10 die sich aus R^^?uckmeldungen der von den Geset-zen be-trof-fe
+-nen B^^?urger/-
+ []
+
+[13] [14] [15]
+Overfull \hbox (32.75473pt too wide) in paragraph at lines 52--52
+[] \OT1/cmr/bx/n/14.4 Be-ratung des Antrags der Frak-tion der CDU/CSU 
+ []
+
+
+! LaTeX Error: Command \quotedblbase unavailable in encoding OT1.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.54 ...t mit unserer Verfassung vereinbar ist.  }
+                                                  
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+! LaTeX Error: Command \quotedblbase unavailable in encoding OT1.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.54 ...t mit unserer Verfassung vereinbar ist.  }
+                                                  
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+! LaTeX Error: Command \quotedblbase unavailable in encoding OT1.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.54 ...t mit unserer Verfassung vereinbar ist.  }
+                                                  
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+! LaTeX Error: Command \quotedblbase unavailable in encoding OT1.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.54 ...t mit unserer Verfassung vereinbar ist.  }
+                                                  
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+[16]
+
+! LaTeX Error: Command \quotedblbase unavailable in encoding OT1.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.58 ...Teile unserer Gesellschaft garantieren.  }
+                                                  
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+Overfull \hbox (5.73839pt too wide) in paragraph at lines 57--59
+\OT1/cmr/bx/n/10 auszu-tauschen und ver-schiedene As-pekte einzubrin-gen, und i
+ch glaube,
+ []
+
+[17] [18]
+Overfull \hbox (2.13641pt too wide) in paragraph at lines 60--60
+[] \OT1/cmr/bx/n/14.4 Er-ste Be-ratung des von der Bun-desregierung
+ []
+
+[19]
+Overfull \hbox (2.13641pt too wide) in paragraph at lines 64--64
+[] \OT1/cmr/bx/n/14.4 Er-ste Be-ratung des von der Bun-desregierung
+ []
+
+
+Overfull \hbox (9.99527pt too wide) in paragraph at lines 65--67
+\OT1/cmr/bx/n/10 Rede: Liebe Frau Bre-her, die Gesamtzahl ist tats^^?achlich ni
+cht gestiegen;
+ []
+
+[20]
+
+! LaTeX Error: Command \quotedblbase unavailable in encoding OT1.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.70 ...lität deutlich verbessert. Vielen Dank. }
+                                                  
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+Overfull \hbox (1.43419pt too wide) in paragraph at lines 69--71
+\OT1/cmr/bx/n/10 ein Restau-rant auszusuchen, weil mein Team gerne chi-ne-sisch
+, deutsch
+ []
+
+
+Overfull \hbox (4.91397pt too wide) in paragraph at lines 69--71
+\OT1/cmr/bx/n/10 Vorkehrun-gen einf^^?uhren wollen. Ich will mal den Un-ter-sch
+ied erkl^^?aren:
+ []
+
+
+Overfull \hbox (3.8968pt too wide) in paragraph at lines 69--71
+\OT1/cmr/bx/n/10 stel-lung von Sozialleis-tun-gen in bar-ri-ere-freien R^^?auml
+ichkeiten gegeben
+ []
+
+
+Overfull \hbox (1.70792pt too wide) in paragraph at lines 69--71
+\OT1/cmr/bx/n/10 freue mich, wenn Sie das un-terst^^?utzen und im []Ubrigen in 
+den L^^?andern,
+ []
+
+
+Overfull \hbox (18.15417pt too wide) in paragraph at lines 69--71
+\OT1/cmr/bx/n/10 nanzierungs-ge-set-zes wun-der-bar f^^?ur Bar-ri-ere-frei-heit
+ ein-set-zen. In meinem
+ []
+
+[21] [22]
+
+! LaTeX Error: Unicode character   (U+202F)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.74 ...nd setzen. Das macht mir große Sorgen.  }
+                                                  
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+! LaTeX Error: Command \quotedblbase unavailable in encoding OT1.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.74 ...nd setzen. Das macht mir große Sorgen.  }
+                                                  
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+! LaTeX Error: Command \quotedblbase unavailable in encoding OT1.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.74 ...nd setzen. Das macht mir große Sorgen.  }
+                                                  
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+Overfull \hbox (19.93549pt too wide) in paragraph at lines 73--75
+\OT1/cmr/bx/n/10 chuss beschlossen, dass der Regel-satz des B^^?urgergelds kom-
+plett gestrichen
+ []
+
+
+Overfull \hbox (13.6926pt too wide) in paragraph at lines 73--75
+\OT1/cmr/bx/n/10 wer-den kann f^^?ur Men-schen, die eine ange-botene Ar-beit ni
+cht aufnehmen.
+ []
+
+
+Overfull \hbox (4.96944pt too wide) in paragraph at lines 73--75
+\OT1/cmr/bx/n/10 Ent-men-schlichung bes-timmter Grup-pen. Es wird das Bild eine
+s Heeres
+ []
+
+
+Overfull \hbox (17.537pt too wide) in paragraph at lines 73--75
+\OT1/cmr/bx/n/10 von Ar-beit-slosen geze-ich-net, als w^^?aren die Men-schen im
+ B^^?urgergeldbezug
+ []
+
+[23] [24]
+Overfull \hbox (8.32141pt too wide) in paragraph at lines 76--76
+[] \OT1/cmr/bx/n/14.4 Be-ratung des Antrags der Ab-ge-ord-neten Ger-
+ []
+
+
+! LaTeX Error: Command \quotedblbase unavailable in encoding OT1.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.78 ...sie weiter auszusortieren. Vielen Dank.  }
+                                                  
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+! LaTeX Error: Command \quotedblbase unavailable in encoding OT1.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.78 ...sie weiter auszusortieren. Vielen Dank.  }
+                                                  
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+[25] [26]
+Overfull \hbox (21.45122pt too wide) in paragraph at lines 80--80
+\OT1/cmr/bx/n/14.4 CDU/CSU einge-brachten En-twurfs eines Geset-
+ []
+
+
+Overfull \hbox (31.34465pt too wide) in paragraph at lines 80--80
+\OT1/cmr/bx/n/14.4 zes zur rechtssicheren Einf^^?uhrung einer Bezahlka-
+ []
+
+
+Overfull \hbox (12.793pt too wide) in paragraph at lines 80--80
+\OT1/cmr/bx/n/14.4 rte im Asyl-be-wer-ber-leis-tungs-ge-setz (Bezahlka-
+ []
+
+
+! LaTeX Error: Command \quotedblbase unavailable in encoding OT1.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.82 ...terhalt selbstständig sichern können.  }
+                                                  
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+! LaTeX Error: Command \quotedblbase unavailable in encoding OT1.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.82 ...terhalt selbstständig sichern können.  }
+                                                  
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+! LaTeX Error: Command \quotedblbase unavailable in encoding OT1.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.82 ...terhalt selbstständig sichern können.  }
+                                                  
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+! LaTeX Error: Command \quotedblbase unavailable in encoding OT1.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.82 ...terhalt selbstständig sichern können.  }
+                                                  
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+! LaTeX Error: Command \quotedblbase unavailable in encoding OT1.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.82 ...terhalt selbstständig sichern können.  }
+                                                  
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+! LaTeX Error: Command \quotedblbase unavailable in encoding OT1.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.82 ...terhalt selbstständig sichern können.  }
+                                                  
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+! LaTeX Error: Command \quotedblbase unavailable in encoding OT1.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.82 ...terhalt selbstständig sichern können.  }
+                                                  
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+Overfull \hbox (5.21751pt too wide) in paragraph at lines 81--83
+\OT1/cmr/bx/n/10 einig in der Zielset-zung, Ba-rauszahlun-gen an Leis-tungsempf
+^^?angerinnen
+ []
+
+
+Overfull \hbox (50.81314pt too wide) in paragraph at lines 81--83
+\OT1/cmr/bx/n/10 und Leis-tungsempf^^?anger nach dem Asyl-be-wer-ber-leis-tungs
+-ge-setz einzuschr^^?anken
+ []
+
+
+Overfull \hbox (4.34447pt too wide) in paragraph at lines 81--83
+\OT1/cmr/bx/n/10 Beruf-ss-chule bezahlen, wo keine Deb-itkarten akzep-tiert wer
+-den? Kann
+ []
+
+[27] [28] [29]
+Overfull \hbox (4.07959pt too wide) in paragraph at lines 84--84
+[] \OT1/cmr/bx/n/14.4 Bezahlka-rte einf^^?uhren { Sach-leis-tungsprinzip
+ []
+
+[30]
+Overfull \hbox (9.1399pt too wide) in paragraph at lines 89--91
+\OT1/cmr/bx/n/10 sich Ar-beiten heute viel mehr lohnt als zuzeiten der Vorg^^?a
+ngerregierung
+ []
+
+[31]
+Overfull \hbox (23.68643pt too wide) in paragraph at lines 92--92
+\OT1/cmr/bx/n/14.4 Berichts des Auss-chusses f^^?ur Ar-beit und Soziales
+ []
+
+
+! LaTeX Error: Command \quotedblbase unavailable in encoding OT1.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.94 ...und weniger Sachsen wagen. Vielen Dank.  }
+                                                  
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+! LaTeX Error: Command \quotedblbase unavailable in encoding OT1.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.94 ...und weniger Sachsen wagen. Vielen Dank.  }
+                                                  
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+! LaTeX Error: Command \quotesinglbase unavailable in encoding OT1.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.94 ...und weniger Sachsen wagen. Vielen Dank.  }
+                                                  
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+! LaTeX Error: Unicode character ʼ (U+02BC)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.94 ...und weniger Sachsen wagen. Vielen Dank.  }
+                                                  
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+! LaTeX Error: Command \quotedblbase unavailable in encoding OT1.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.94 ...und weniger Sachsen wagen. Vielen Dank.  }
+                                                  
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+! LaTeX Error: Command \quotedblbase unavailable in encoding OT1.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.94 ...und weniger Sachsen wagen. Vielen Dank.  }
+                                                  
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+Overfull \hbox (1.81898pt too wide) in paragraph at lines 93--95
+\OT1/cmr/bx/n/10 Demokratin-nen und Demokraten an einer Stelle gemein-sam Gedan
+ken
+ []
+
+
+Overfull \hbox (16.75282pt too wide) in paragraph at lines 93--95
+\OT1/cmr/bx/n/10 nen. Wir haben ger-ade die Wiedere-inf^^?uhrung der Wohnge-mei
+nn^^?utzigkeit
+ []
+
+[32] [33]
+Overfull \hbox (12.04642pt too wide) in paragraph at lines 96--96
+[] \OT1/cmr/bx/n/14.4 Be-ratung des Antrags der Ab-ge-ord-neten Ren^^Se
+ []
+
+
+Overfull \hbox (12.30957pt too wide) in paragraph at lines 96--96
+\OT1/cmr/bx/n/14.4 Springer, J^^?urgen Pohl, Ul-rike Schielke-Ziesing,
+ []
+
+
+! LaTeX Error: Command \quotedblbase unavailable in encoding OT1.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.98 ...enschen in diesem Land schlechter geht.  }
+                                                  
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+! LaTeX Error: Command \quotedblbase unavailable in encoding OT1.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.98 ...enschen in diesem Land schlechter geht.  }
+                                                  
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+! LaTeX Error: Command \quotedblbase unavailable in encoding OT1.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.98 ...enschen in diesem Land schlechter geht.  }
+                                                  
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+! LaTeX Error: Command \quotedblbase unavailable in encoding OT1.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.98 ...enschen in diesem Land schlechter geht.  }
+                                                  
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+Overfull \hbox (8.74536pt too wide) in paragraph at lines 97--99
+\OT1/cmr/bx/n/10 Das be-deutet in der Kon-se-quenz, dass 40 Prozent aller Ar-be
+it-nehmerin-
+ []
+
+
+Overfull \hbox (23.08267pt too wide) in paragraph at lines 97--99
+\OT1/cmr/bx/n/10 glaube, die Men-schen da drau^^Yen soll-ten wis-sen, dass Sie 
+null Verbesserun-
+ []
+
+[34] [35]
+
+! LaTeX Error: Command \quotedblbase unavailable in encoding OT1.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.102 ...diesem Land gegeneinander aufzuhetzen.  }
+                                                  
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+! LaTeX Error: Unicode character   (U+202F)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.102 ...diesem Land gegeneinander aufzuhetzen.  }
+                                                  
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+Overfull \hbox (2.22209pt too wide) in paragraph at lines 101--103
+\OT1/cmr/bx/n/10 fahren. Schauen wir uns doch ein-mal das Konzept an, das Sie v
+orschla-
+ []
+
+[36] [37]
+Overfull \hbox (12.04642pt too wide) in paragraph at lines 104--104
+[] \OT1/cmr/bx/n/14.4 Be-ratung des Antrags der Ab-ge-ord-neten Ren^^Se
+ []
+
+
+! LaTeX Error: Unicode character   (U+202F)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.106 ...e Behandlung zu erhalten. Vielen Dank.  }
+                                                  
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+[38] [39]
+Overfull \hbox (40.85472pt too wide) in paragraph at lines 108--108
+[] \OT1/cmr/bx/n/14.4 Be-ratung des Antrags der Frak-tion der CDU/CSU 
+ []
+
+
+! LaTeX Error: Command \quotedblbase unavailable in encoding OT1.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.110 ...eine Tür steht Ihnen jederzeit offen.  }
+                                                  
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+! LaTeX Error: Command \quotedblbase unavailable in encoding OT1.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.110 ...eine Tür steht Ihnen jederzeit offen.  }
+                                                  
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+Overfull \hbox (7.08287pt too wide) in paragraph at lines 109--111
+\OT1/cmr/bx/n/10 machen und ein Kom-pe-tenzzen-trum Le-ichte Sprache/Geb^^?arde
+nsprache
+ []
+
+
+Overfull \hbox (34.76457pt too wide) in paragraph at lines 109--111
+\OT1/cmr/bx/n/10 destages, wo drin-steht, an welchem Tag welche De-bat-ten in G
+eb^^?ardensprache
+ []
+
+
+Overfull \hbox (28.341pt too wide) in paragraph at lines 109--111
+\OT1/cmr/bx/n/10 Wir haben in der Pan-demie lange ge-braucht, bis tats^^?achlic
+h []Ubersetzungen,
+ []
+
+
+Overfull \hbox (54.82704pt too wide) in paragraph at lines 109--111
+\OT1/cmr/bx/n/10 Land in Eu-ropa geset-zliche Regelun-gen zu le-ichter Sprache 
+und Geb^^?ardensprache
+ []
+
+[40] [41]
+
+! LaTeX Error: Command \quotedblbase unavailable in encoding OT1.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.114 ...auf die, die es betrifft! Vielen Dank.  }
+                                                  
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+! You can't use `macro parameter character #' in horizontal mode.
+<argument> ...der erste Tweet unter dem Hashtag ##
+                                                  IchBinArmutsbetroffen. Unt...
+l.114 ...auf die, die es betrifft! Vielen Dank.  }
+                                                  
+Sorry, but I'm not programmed to handle this case;
+I'll just pretend that you didn't ask for it.
+If you're in the wrong mode, you might be able to
+return to the right one by typing `I}' or `I$' or `I\par'.
+
+
+! LaTeX Error: Unicode character   (U+202F)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.114 ...auf die, die es betrifft! Vielen Dank.  }
+                                                  
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+Overfull \hbox (7.58754pt too wide) in paragraph at lines 113--115
+\OT1/cmr/bx/n/10 Um-fra-gen durch. Im Jahr 2022 sagen ^^?uber 80 Prozent der Te
+ilnehmer/-
+ []
+
+
+Overfull \hbox (19.90955pt too wide) in paragraph at lines 113--115
+\OT1/cmr/bx/n/10 auff^^?angt. Die Er-mit-tlung der Regels^^?atze hat aber ein g
+anz grunds^^?atzliches
+ []
+
+[42] [43]
+Overfull \hbox (19.91139pt too wide) in paragraph at lines 116--116
+[] \OT1/cmr/bx/n/14.4 a) Er-ste Be-ratung des von der Bun-desregierung
+ []
+
+
+Overfull \hbox (5.47797pt too wide) in paragraph at lines 116--116
+\OT1/cmr/bx/n/14.4 einge-brachten En-twurfs eines Zw^^?olften Geset-
+ []
+
+
+Overfull \hbox (13.7697pt too wide) in paragraph at lines 116--116
+\OT1/cmr/bx/n/14.4 zes zur []Anderung des Zweiten Buches Sozialge-
+ []
+
+
+! LaTeX Error: Command \quotedblbase unavailable in encoding OT1.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.118 ...e mich auf die anstehenden Beratungen.  }
+                                                  
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+Overfull \hbox (17.25087pt too wide) in paragraph at lines 117--119
+\OT1/cmr/bx/n/10 Kosten f^^?ur Woh-nung und Un-terkunft in tats^^?achlicher H^^
+?ohe ^^?ubernommen.
+ []
+
+
+Overfull \hbox (9.3027pt too wide) in paragraph at lines 117--119
+\OT1/cmr/bx/n/10 manchen Punk-ten liegen noch Auf-gaben vor uns. Beispiel-sweis
+e m^^?ussen
+ []
+
+[44] [45]
+Overfull \hbox (12.04642pt too wide) in paragraph at lines 120--120
+[] \OT1/cmr/bx/n/14.4 Be-ratung des Antrags der Ab-ge-ord-neten Ren^^Se
+ []
+
+
+! LaTeX Error: Command \quotedblbase unavailable in encoding OT1.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.137 ...tiplen Krisen aktuell zu unterstützen. }
+                                                  
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+! LaTeX Error: Command \quotedblbase unavailable in encoding OT1.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.137 ...tiplen Krisen aktuell zu unterstützen. }
+                                                  
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+! LaTeX Error: Command \quotedblbase unavailable in encoding OT1.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.137 ...tiplen Krisen aktuell zu unterstützen. }
+                                                  
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+! LaTeX Error: Command \quotedblbase unavailable in encoding OT1.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.137 ...tiplen Krisen aktuell zu unterstützen. }
+                                                  
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+! LaTeX Error: Command \quotedblbase unavailable in encoding OT1.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.137 ...tiplen Krisen aktuell zu unterstützen. }
+                                                  
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+Overfull \hbox (19.67174pt too wide) in paragraph at lines 121--138
+\OT1/cmr/bx/n/10 ter-na-tionalen Part-ner bei der Verurteilung dieses Bruchs de
+s V^^?olkerrechts
+ []
+
+
+Overfull \hbox (13.06796pt too wide) in paragraph at lines 121--138
+\OT1/cmr/bx/n/10 Tage-sor-d-nungspunkt be-fassen. Sie wollen ein Ende des Recht
+-skreiswech-
+ []
+
+[46] [47]
+Overfull \hbox (12.04642pt too wide) in paragraph at lines 139--139
+[] \OT1/cmr/bx/n/14.4 Be-ratung des Antrags der Ab-ge-ord-neten Ren^^Se
+ []
+
+
+Overfull \hbox (1.98552pt too wide) in paragraph at lines 140--149
+\OT1/cmr/bx/n/10 sucht, das ^^?uber die Krankenkassen-beitr^^?age zu skan-dal-i
+sieren, wo selbst
+ []
+
+[48]
+Overfull \hbox (13.44463pt too wide) in paragraph at lines 150--150
+\OT1/cmr/bx/n/14.4 Bun-desregierung einge-brachten En-twurfs eines
+ []
+
+
+Overfull \hbox (0.10306pt too wide) in paragraph at lines 150--150
+\OT1/cmr/bx/n/14.4 Zw^^?olften Geset-zes zur []Anderung des Zweiten
+ []
+
+
+Overfull \hbox (16.93634pt too wide) in paragraph at lines 150--150
+\OT1/cmr/bx/n/14.4 Buches Sozialge-set-zbuch und an-derer Gesetze {
+ []
+
+
+! LaTeX Error: Unicode character   (U+202F)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.152 ...esen Menschen. Das ist unsere Aufgabe.  }
+                                                  
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+! LaTeX Error: Unicode character   (U+202F)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.152 ...esen Menschen. Das ist unsere Aufgabe.  }
+                                                  
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+! LaTeX Error: Command \quotedblbase unavailable in encoding OT1.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.152 ...esen Menschen. Das ist unsere Aufgabe.  }
+                                                  
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+! LaTeX Error: Command \quotedblbase unavailable in encoding OT1.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.152 ...esen Menschen. Das ist unsere Aufgabe.  }
+                                                  
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+[49] [50]
+Overfull \hbox (40.85472pt too wide) in paragraph at lines 154--154
+[] \OT1/cmr/bx/n/14.4 Be-ratung des Antrags der Frak-tion der CDU/CSU 
+ []
+
+
+! LaTeX Error: Command \quotedblbase unavailable in encoding OT1.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.188 ...f die Zusammenarbeit an dieser Stelle.  }
+                                                  
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+Overfull \hbox (0.99173pt too wide) in paragraph at lines 155--189
+\OT1/cmr/bx/n/10 ausdr^^?ucklich. Aber die Verpflich-tung zum Ab-bau von Bar-ri
+-eren verse-
+ []
+
+[51] (src/main/resources/temp/rede.aux)
+ ***********
+LaTeX2e <2023-11-01> patch level 1
+L3 programming layer <2024-01-22>
+ ***********
+ ) 
+Here is how much of TeX's memory you used:
+ 1352 strings out of 476182
+ 22514 string characters out of 5795595
+ 1937975 words of memory out of 5000000
+ 23383 multiletter control sequences out of 15000+600000
+ 562017 words of font info for 49 fonts, out of 8000000 for 9000
+ 14 hyphenation exceptions out of 8191
+ 57i,6n,65p,6896b,202s stack positions out of 10000i,1000n,20000p,200000b,200000s
+</usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></us
+r/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></usr/shar
+e/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/share/texli
+ve/texmf-dist/fonts/type1/public/amsfonts/cm/cmr17.pfb>
+Output written on src/main/resources/temp/rede.pdf (51 pages, 173997 bytes).
+PDF statistics:
+ 191 PDF objects out of 1000 (max. 8388607)
+ 127 compressed objects within 2 object streams
+ 0 named destinations out of 1000 (max. 500000)
+ 6 words of extra memory for PDF output out of 10000 (max. 10000000)
+

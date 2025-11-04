@@ -1,0 +1,146 @@
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+
+.profile-container {
+    display: flex;
+    align-items: center;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+}
+
+.redner-image {
+    width: 150px;
+    height: 150px;
+    margin-right: 20px;
+    border-radius: 75px;
+}
+
+.details p {
+    margin: 5px 0;
+    color: #333;
+}
+
+h1 {
+    color: #333;
+    font-size: 24px;
+}
+
+#text {
+    background-color: #f0f0f0;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    background-color: #007BFF;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+.chart {
+    background: white;
+    padding: 15px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    flex: 1 1 30%;
+    margin: 10px;
+    min-height: 400px;
+    box-sizing: border-box;
+}
+
+
+
+.sunburstChart {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ccc;
+    margin-top: 50px;
+}
+
+.legend-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.legend-container div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.legend-color {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    border: 1px solid #000;
+}
+
+.fa-backward {
+    color: #007BFF;
+    font-size: 45px;
+}
+.primary {
+    padding: 2px;
+    border-radius: 3px;
+    transition: background-color 0.3s ease;
+}
+.secondary {
+    padding: 5px;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
+.sentiment-icon {
+    font-size: 0.9em;
+    margin-left: 5px;
+    cursor: help;
+}
+/* navbar */
+.navbar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #333;
+}
+
+.navbar li {
+    float: left;
+}
+
+.navbar li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+
+.navbar li a:hover {
+    background-color: #111;
+}
+form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+}
+

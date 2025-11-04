@@ -1,0 +1,185 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #1e1e1e;
+    color: #fff;
+}
+
+header {
+    background-color: #121212;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.5em;
+    color: #009be8;
+    letter-spacing: 2px;
+}
+
+form input, form button {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #444;
+    border-radius: 4px;
+    background: #262626;
+    color: white;
+}
+
+
+
+.container {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.backcontainer {
+    margin-bottom: 20px;
+}
+
+.back-button {
+    text-decoration: none;
+    color: #dc0cd3;
+    font-weight: bold;
+}
+
+.profile-container {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    margin-bottom: 30px;
+}
+
+.redner-image {
+    flex: 0 0 auto;
+    width: 350px;
+    height: auto;
+    border-radius: 8px;
+}
+
+.details {
+    flex: 1;
+    background-color: #262626;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.details strong {
+    color: #297196;
+}
+
+h2 {
+    color: #00b3b3;
+    font-size: 1.8em;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background-color: #333;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    transition: transform 0.3s ease;
+}
+
+
+
+.nlp-button-container {
+    text-align: right;
+    margin-top: 10px;
+}
+
+.nlp-button {
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+
+
+
+.speech-box {
+    border: 1px solid #3b3737;
+    padding: 15px;
+    margin-top: 20px;
+    background-color: #363232;
+    border-radius: 8px;
+}
+.speech-box span {
+    display: block;
+    margin-bottom: 8px;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+p {
+    margin-bottom: 10px;
+}
+
+.fa-house {
+    font-size: 40px;
+    color: #adadad;
+}
+
+
+.fa-comment {
+    font-size: 20px;
+    color: #ffffff;
+}
+
+.fa-chart-simple {
+    font-size: 30px;
+    color: #e0d4cd;
+}
+.noColor .annotation {
+    background-color: transparent !important;
+}
+
+.pdfCon {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    text-decoration: none;
+    color: #e0d4cd;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+
+
+
+.navbar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #333;
+}
+
+.navbar li {
+    float: left;
+}
+
+.navbar li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+
+.navbar li a:hover {
+    background-color: #111;
+}
